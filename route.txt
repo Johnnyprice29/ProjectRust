@@ -1,0 +1,7 @@
+45.070, 7.680, Torino Centro, 2
+45.140, 7.770, Settimo Torinese, 3
+45.190, 7.880, Chivasso, 2
+45.370, 8.170, Santhià, 4
+45.560, 8.050, Biella (Arrivo), 5
+45.560, 8.050, Biella (Sosta 1), 5
+45.560, 8.050, Biella (Sosta 2), 5
